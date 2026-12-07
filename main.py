@@ -11,18 +11,16 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "BTC is near $47,100 on 7 Dec, up 7% after a weekend low of $40,953, "
-    "weakest since Jan 2024, 38% below a month ago. The break has a named "
-    "cause: NSA/tech warnings that AI can weaken key encryption knocked 20% "
-    "off BTC since Thursday; old wallets, not the chain, are exposed. That "
-    "overhang cannot clear in 18 days: no fix can be deployed and trusted by "
-    "Christmas. Macro tightens too: markets price ~91% odds the Fed hikes "
-    "25bp on 9 Dec to 4.00-4.25%, January a live risk. Yet $41,000 held and "
-    "buyers lifted price $6,000, so forced selling looks spent unless "
-    "headlines worsen. Call: $49,500 on Christmas Day, range "
-    "$43,000-$56,000, 60% confidence. Wrong below $43k if a wallet exploit "
-    "lands or the Fed signals 50bp/January tightening; above $56k if NSA "
-    "rules ring-fence the risk and ETF buyers return."
+    "Christmas Day call: BTC $49,500, range $43,000-$56,000, 60% "
+    "confidence. Why not lower: $40,953 held on the weekend and buyers "
+    "already lifted it 7% to $47,100 by 7 Dec, so forced selling looks "
+    "spent. Why not higher: NSA/tech warnings that AI can weaken key "
+    "encryption cut 20% since Thursday, left BTC 38% below a month ago, "
+    "and no fix for exposed old wallets can be deployed and trusted in "
+    "18 days. Macro caps it too: ~91% odds the Fed hikes 25bp on 9 Dec "
+    "to 4.00-4.25%. Wrong below $43k if a wallet exploit lands or the "
+    "Fed turns hawkish for January; above $56k if the risk is "
+    "ring-fenced and ETF buyers rush back."
 )
 
 
